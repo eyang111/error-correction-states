@@ -1,0 +1,37 @@
+{
+  "best_dev_exact_match": 0.9685,
+  "steps_trained": 5631,
+  "stopped_early": false,
+  "history": [
+    {
+      "step": 1000,
+      "epoch": 0.178,
+      "dev_exact_match": 0.7575
+    },
+    {
+      "step": 2000,
+      "epoch": 0.355,
+      "dev_exact_match": 0.9045
+    },
+    {
+      "step": 3000,
+      "epoch": 0.533,
+      "dev_exact_match": 0.9385
+    },
+    {
+      "step": 4000,
+      "epoch": 0.71,
+      "dev_exact_match": 0.957
+    },
+    {
+      "step": 5000,
+      "epoch": 0.888,
+      "dev_exact_match": 0.9625
+    },
+    {
+      "step": 5631,
+      "epoch": 1.0,
+      "dev_exact_match": 0.9685
+    }
+  ]
+}

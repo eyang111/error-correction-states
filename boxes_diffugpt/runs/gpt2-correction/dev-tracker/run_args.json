@@ -1,0 +1,9 @@
+{
+  "command": "eval",
+  "mode": "tracker",
+  "batch_size": 32,
+  "max_new_tokens": 160,
+  "checkpoint": "/home/eyang1/entity-tracking-lms/outputs/gpt2-medium/best",
+  "data": "/home/eyang1/boxes_diffugpt/work/DiffuLLaMA/LLaMA-Factory/data/boxes_correction/corr_dev.json",
+  "out": "/home/eyang1/boxes_diffugpt/runs/gpt2-correction/dev-tracker"
+}

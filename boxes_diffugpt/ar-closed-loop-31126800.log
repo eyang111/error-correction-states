@@ -1,0 +1,40 @@
+Data: /orcd/home/002/eyang1/boxes_diffugpt/work/DiffuLLaMA/LLaMA-Factory/data/boxes_correction_action50/corr_dev.json
+AR checkpoint: /orcd/home/002/eyang1/boxes_diffugpt/runs/gpt2-correction-action50/checkpoint
+200 trajectories; 2400 steps; corrupt_share=0.5; seed=0
+Output: /orcd/home/002/eyang1/boxes_diffugpt/work/eval/closed_loop/boxes_corr_dev/diffugpt-m-correction-action50-retry-direct-ar-comparison
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:  41%|████      | 119/292 [00:00<00:00, 1165.93it/s]Loading weights:  82%|████████▏ | 239/292 [00:00<00:00, 1168.39it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 1248.50it/s]
+[closed loop] step 1/12: 200 trajectories in 8s
+[closed loop] step 2/12: 200 trajectories in 6s
+[closed loop] step 3/12: 200 trajectories in 6s
+[closed loop] step 4/12: 200 trajectories in 6s
+[closed loop] step 5/12: 200 trajectories in 6s
+[closed loop] step 6/12: 200 trajectories in 6s
+[closed loop] step 7/12: 200 trajectories in 6s
+[closed loop] step 8/12: 200 trajectories in 6s
+[closed loop] step 9/12: 200 trajectories in 6s
+[closed loop] step 10/12: 200 trajectories in 6s
+[closed loop] step 11/12: 200 trajectories in 6s
+[closed loop] step 12/12: 200 trajectories in 5s
+
+Metric                              DiffuGPT     GPT-2 AR
+teacher_forced_state_accuracy         0.917       1.000
+state_accuracy_all_steps              0.733       0.995
+final_state_accuracy                  0.600       0.995
+all_states_right                      0.355       0.995
+fallback_rate                         0.010       0.000
+DiffuGPT: recovery=0.121 over 560 steps following a wrong state
+GPT-2 AR: recovery=0.000 over 10 steps following a wrong state
+
+Step   DiffuGPT state accuracy   GPT-2 AR state accuracy
+   1                    93.00%                   100.00%
+   2                    85.50%                    99.50%
+   3                    84.00%                    99.50%
+   4                    78.50%                    99.50%
+   5                    77.50%                    99.50%
+   6                    73.50%                    99.50%
+   7                    68.50%                    99.50%
+   8                    68.00%                    99.50%
+   9                    67.00%                    99.50%
+  10                    63.00%                    99.50%
+  11                    61.50%                    99.50%
+  12                    60.00%                    99.50%

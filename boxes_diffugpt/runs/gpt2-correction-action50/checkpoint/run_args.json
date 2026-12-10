@@ -1,0 +1,7 @@
+{
+  "command": "train",
+  "cutoff": 320,
+  "checkpoint": "/home/eyang1/entity-tracking-lms/outputs/gpt2-medium/best",
+  "data": "/home/eyang1/boxes_diffugpt/work/DiffuLLaMA/LLaMA-Factory/data/boxes_correction_action50/corr_train.json",
+  "out": "/home/eyang1/boxes_diffugpt/runs/gpt2-correction-action50/checkpoint"
+}

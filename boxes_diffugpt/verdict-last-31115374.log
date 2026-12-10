@@ -1,0 +1,119 @@
+Checkpoint: /orcd/home/002/eyang1/boxes_diffugpt/work/outputs/diffugpt-m-correction-action50-retry
+Results: /home/eyang1/boxes_diffugpt/work/eval/correction/boxes_corr_dev/diffugpt-m-correction-action50-retry-direct-verdict-last
+63 state passes + 1 unrestricted verdict pass
+[correction] 4800 examples, 4800 inputs to decode (direct mode), 0 already done
+/home/eyang1/.conda/envs/diffugpt/lib/python3.11/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+11/30/2026 16:36:28 - WARNING - llamafactory.model.loader - New tokens have been added, changed `resize_vocab` to True.
+11/30/2026 16:36:29 - INFO - llamafactory.model.model_utils.attention - Using vanilla attention implementation.
+11/30/2026 16:36:29 - INFO - llamafactory.model.patcher - Using KV cache for faster generation.
+11/30/2026 16:36:31 - INFO - llamafactory.model.model_utils.embedding - Resized token embeddings from 50257 to 50258.
+11/30/2026 16:36:31 - INFO - llamafactory.model.model_utils.attention - Using torch SDPA for faster training and inference.
+11/30/2026 16:36:33 - INFO - llamafactory.model.loader - all params: 354,824,192
+[boxes] loaded /orcd/home/002/eyang1/boxes_diffugpt/work/outputs/diffugpt-m-correction-action50-retry on cuda (bf16)
+[correction] 64/4800  4.5 inputs/s  eta 17.6 min
+[correction] 128/4800  4.6 inputs/s  eta 16.8 min
+[correction] 192/4800  4.7 inputs/s  eta 16.4 min
+[correction] 256/4800  4.7 inputs/s  eta 16.1 min
+[correction] 320/4800  4.7 inputs/s  eta 15.8 min
+[correction] 384/4800  4.7 inputs/s  eta 15.5 min
+[correction] 448/4800  4.7 inputs/s  eta 15.3 min
+[correction] 512/4800  4.7 inputs/s  eta 15.1 min
+[correction] 576/4800  4.8 inputs/s  eta 14.8 min
+[correction] 640/4800  4.8 inputs/s  eta 14.6 min
+[correction] 704/4800  4.8 inputs/s  eta 14.4 min
+[correction] 768/4800  4.8 inputs/s  eta 14.1 min
+[correction] 832/4800  4.8 inputs/s  eta 13.9 min
+[correction] 896/4800  4.8 inputs/s  eta 13.7 min
+[correction] 960/4800  4.8 inputs/s  eta 13.4 min
+[correction] 1024/4800  4.8 inputs/s  eta 13.2 min
+[correction] 1088/4800  4.8 inputs/s  eta 13.0 min
+[correction] 1152/4800  4.8 inputs/s  eta 12.8 min
+[correction] 1216/4800  4.8 inputs/s  eta 12.5 min
+[correction] 1280/4800  4.8 inputs/s  eta 12.3 min
+[correction] 1344/4800  4.8 inputs/s  eta 12.1 min
+[correction] 1408/4800  4.8 inputs/s  eta 11.9 min
+[correction] 1472/4800  4.8 inputs/s  eta 11.6 min
+[correction] 1536/4800  4.8 inputs/s  eta 11.4 min
+[correction] 1600/4800  4.8 inputs/s  eta 11.2 min
+[correction] 1664/4800  4.8 inputs/s  eta 11.0 min
+[correction] 1728/4800  4.8 inputs/s  eta 10.7 min
+[correction] 1792/4800  4.8 inputs/s  eta 10.5 min
+[correction] 1856/4800  4.8 inputs/s  eta 10.3 min
+[correction] 1920/4800  4.8 inputs/s  eta 10.1 min
+[correction] 1984/4800  4.8 inputs/s  eta 9.8 min
+[correction] 2048/4800  4.8 inputs/s  eta 9.6 min
+[correction] 2112/4800  4.8 inputs/s  eta 9.4 min
+[correction] 2176/4800  4.8 inputs/s  eta 9.2 min
+[correction] 2240/4800  4.8 inputs/s  eta 8.9 min
+[correction] 2304/4800  4.8 inputs/s  eta 8.7 min
+[correction] 2368/4800  4.8 inputs/s  eta 8.5 min
+[correction] 2432/4800  4.8 inputs/s  eta 8.3 min
+[correction] 2496/4800  4.8 inputs/s  eta 8.1 min
+[correction] 2560/4800  4.8 inputs/s  eta 7.8 min
+[correction] 2624/4800  4.8 inputs/s  eta 7.6 min
+[correction] 2688/4800  4.8 inputs/s  eta 7.4 min
+[correction] 2752/4800  4.8 inputs/s  eta 7.2 min
+[correction] 2816/4800  4.8 inputs/s  eta 6.9 min
+[correction] 2880/4800  4.8 inputs/s  eta 6.7 min
+[correction] 2944/4800  4.8 inputs/s  eta 6.5 min
+[correction] 3008/4800  4.8 inputs/s  eta 6.3 min
+[correction] 3072/4800  4.8 inputs/s  eta 6.0 min
+[correction] 3136/4800  4.8 inputs/s  eta 5.8 min
+[correction] 3200/4800  4.8 inputs/s  eta 5.6 min
+[correction] 3264/4800  4.8 inputs/s  eta 5.4 min
+[correction] 3328/4800  4.8 inputs/s  eta 5.1 min
+[correction] 3392/4800  4.8 inputs/s  eta 4.9 min
+[correction] 3456/4800  4.8 inputs/s  eta 4.7 min
+[correction] 3520/4800  4.8 inputs/s  eta 4.5 min
+[correction] 3584/4800  4.8 inputs/s  eta 4.2 min
+[correction] 3648/4800  4.8 inputs/s  eta 4.0 min
+[correction] 3712/4800  4.8 inputs/s  eta 3.8 min
+[correction] 3776/4800  4.8 inputs/s  eta 3.6 min
+[correction] 3840/4800  4.8 inputs/s  eta 3.4 min
+[correction] 3904/4800  4.8 inputs/s  eta 3.1 min
+[correction] 3968/4800  4.8 inputs/s  eta 2.9 min
+[correction] 4032/4800  4.8 inputs/s  eta 2.7 min
+[correction] 4096/4800  4.8 inputs/s  eta 2.5 min
+[correction] 4160/4800  4.8 inputs/s  eta 2.2 min
+[correction] 4224/4800  4.8 inputs/s  eta 2.0 min
+[correction] 4288/4800  4.8 inputs/s  eta 1.8 min
+[correction] 4352/4800  4.8 inputs/s  eta 1.6 min
+[correction] 4416/4800  4.8 inputs/s  eta 1.3 min
+[correction] 4480/4800  4.8 inputs/s  eta 1.1 min
+[correction] 4544/4800  4.8 inputs/s  eta 0.9 min
+[correction] 4608/4800  4.8 inputs/s  eta 0.7 min
+[correction] 4672/4800  4.8 inputs/s  eta 0.4 min
+[correction] 4736/4800  4.8 inputs/s  eta 0.2 min
+[correction] 4800/4800  4.8 inputs/s  eta 0.0 min
+
+boxes_corr_dev | mode direct | 64 diffusion steps | /orcd/home/002/eyang1/boxes_diffugpt/work/outputs/diffugpt-m-correction-action50-retry
+  4800 examples (2400 true candidates, 2400 corrupted)
+  detection   accuracy 0.5802   flags corrupted 0.8213   accepts true 0.3392   precision 0.5541   F1 0.6617   unparsable 0.0000
+  repair      exact 0.6871   exact when flagged 0.8366   boxes right 0.7908
+  adopted state is the true next state: 0.8406
+  written state   is the true next state 0.9158   unreadable 0.0077   verdict agrees with it 0.5604
+  verdict read off the written state (Yes exactly when it equals the candidate): detection 0.9592   flags corrupted 0.9254   accepts true 0.9929
+  corrupted candidates by error kind / location:      n   flagged   repaired   state right   state = candidate
+    add                               825    0.8048    0.6679      0.8194        0.1576
+    move                              778    0.8792    0.6710      0.7738        0.0180
+    remove                            797    0.7817    0.7227      0.9222        0.0439
+    action boxes only                 344    0.7587    0.4884      0.6221        0.3023
+    untouched boxes only             1777    0.8199    0.7552      0.9246        0.0343
+    both                              279    0.9068    0.4982      0.5591        0.0502
+  all examples by action:      n   detection   adopted state
+    move               1390    0.5590      0.8101
+    put                1158    0.5604      0.8472
+    remove             2252    0.6035      0.8561
+  -> /home/eyang1/boxes_diffugpt/work/eval/correction/boxes_corr_dev/diffugpt-m-correction-action50-retry-direct-verdict-last/metrics.json
+
+Dev metric                           Ordinary       Verdict last
+detection_accuracy                     58.00%          58.02%
+flags_corrupted (recall)               81.92%          82.12%
+accepts_true (specificity)             34.08%          33.92%
+written_state_accuracy                 91.62%          91.58%
+written_state_unreadable                0.75%           0.77%
+repair_exact                           69.21%          68.71%
+adopted_state_accuracy                 84.17%          84.06%
+unparsable                              0.00%           0.00%
+Detection from state comparison        95.67%          95.92%

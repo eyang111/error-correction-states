@@ -1,0 +1,88 @@
+{
+  "written_state_accuracy": 0.9996666666666667,
+  "written_state_unreadable": 0.0,
+  "verdict_agrees_with_written_state": 0.9999166666666667,
+  "examples": 12000,
+  "true_candidates": 6000,
+  "corrupted_candidates": 6000,
+  "detection_accuracy": 1.0,
+  "flags_corrupted (recall)": 1.0,
+  "accepts_true (specificity)": 1.0,
+  "precision": 1.0,
+  "f1": 1.0,
+  "unparsable": 0.0,
+  "repair_exact": 0.9995,
+  "repair_exact_when_flagged": 0.9995,
+  "repair_box_accuracy": 0.9999285714285716,
+  "adopted_state_accuracy": 0.99975,
+  "by_error_kind": {
+    "add": {
+      "n": 1968,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    },
+    "move": {
+      "n": 2041,
+      "flagged": 1.0,
+      "repaired_exactly": 0.9990200881920627,
+      "state_right": 0.9990200881920627,
+      "wrote_candidate": 0.0
+    },
+    "remove": {
+      "n": 1991,
+      "flagged": 1.0,
+      "repaired_exactly": 0.9994977398292315,
+      "state_right": 0.9994977398292315,
+      "wrote_candidate": 0.0
+    }
+  },
+  "by_error_location": {
+    "action boxes only": {
+      "n": 844,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    },
+    "untouched boxes only": {
+      "n": 4451,
+      "flagged": 1.0,
+      "repaired_exactly": 0.9995506627724107,
+      "state_right": 0.9995506627724107,
+      "wrote_candidate": 0.0
+    },
+    "both": {
+      "n": 705,
+      "flagged": 1.0,
+      "repaired_exactly": 0.9985815602836879,
+      "state_right": 0.9985815602836879,
+      "wrote_candidate": 0.0
+    }
+  },
+  "by_action": {
+    "move": {
+      "n": 3624,
+      "detection_accuracy": 1.0,
+      "adopted_state_accuracy": 0.9997240618101545
+    },
+    "put": {
+      "n": 2888,
+      "detection_accuracy": 1.0,
+      "adopted_state_accuracy": 1.0
+    },
+    "remove": {
+      "n": 5488,
+      "detection_accuracy": 1.0,
+      "adopted_state_accuracy": 0.9996355685131195
+    }
+  },
+  "verdict_from_written_state": {
+    "detection_accuracy": 0.9999166666666667,
+    "flags_corrupted (recall)": 1.0,
+    "accepts_true (specificity)": 0.9998333333333334,
+    "precision": 0.9998333611064822,
+    "f1": 0.9999166736105325
+  }
+}

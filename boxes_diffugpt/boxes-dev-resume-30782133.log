@@ -1,0 +1,34 @@
+[correction] 4800 examples, 4800 inputs to decode (direct mode), 4480 already done
+/home/eyang1/.conda/envs/diffugpt/lib/python3.11/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+11/27/2026 23:35:26 - WARNING - llamafactory.model.loader - New tokens have been added, changed `resize_vocab` to True.
+11/27/2026 23:35:27 - INFO - llamafactory.model.model_utils.attention - Using vanilla attention implementation.
+11/27/2026 23:35:27 - INFO - llamafactory.model.patcher - Using KV cache for faster generation.
+11/27/2026 23:35:29 - INFO - llamafactory.model.model_utils.embedding - Resized token embeddings from 50257 to 50258.
+11/27/2026 23:35:29 - INFO - llamafactory.model.model_utils.attention - Using torch SDPA for faster training and inference.
+11/27/2026 23:35:30 - INFO - llamafactory.model.loader - all params: 354,824,192
+[boxes] loaded work/outputs/diffugpt-m-correction-full on cuda (bf16)
+[correction] 64/320  4.5 inputs/s  eta 0.9 min
+[correction] 128/320  4.6 inputs/s  eta 0.7 min
+[correction] 192/320  4.7 inputs/s  eta 0.5 min
+[correction] 256/320  4.7 inputs/s  eta 0.2 min
+[correction] 320/320  4.7 inputs/s  eta 0.0 min
+
+boxes_corr_dev | mode direct | 64 diffusion steps | /orcd/home/002/eyang1/boxes_diffugpt/work/outputs/diffugpt-m-correction-full
+  4800 examples (2400 true candidates, 2400 corrupted)
+  detection   accuracy 0.5863   flags corrupted 0.8496   accepts true 0.3229   precision 0.5565   F1 0.6725   unparsable 0.0000
+  repair      exact 0.6421   exact when flagged 0.7558   boxes right 0.8071
+  adopted state is the true next state: 0.8181
+  written state   is the true next state 0.8690   unreadable 0.0096   verdict agrees with it 0.5532
+  corrupted candidates by error kind / location:      n   flagged   repaired
+    add                               825    0.8352    0.5927
+    move                              778    0.9062    0.5990
+    remove                            797    0.8093    0.7353
+    action boxes only                 344    0.7936    0.2820
+    untouched boxes only             1777    0.8531    0.7631
+    both                              279    0.8961    0.3154
+  all examples by action:      n   detection   adopted state
+    move               1390    0.5626      0.7748
+    put                1158    0.5699      0.8100
+    remove             2252    0.6092      0.8490
+  -> /home/eyang1/boxes_diffugpt/work/eval/correction/boxes_corr_dev/diffugpt-m-correction-full-direct/metrics.json

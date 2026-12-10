@@ -1,0 +1,88 @@
+{
+  "written_state_accuracy": 0.9997916666666666,
+  "written_state_unreadable": 0.00020833333333333335,
+  "verdict_agrees_with_written_state": 0.9997916232548447,
+  "examples": 4800,
+  "true_candidates": 2400,
+  "corrupted_candidates": 2400,
+  "detection_accuracy": 0.9995833333333334,
+  "flags_corrupted (recall)": 0.9991666666666666,
+  "accepts_true (specificity)": 1.0,
+  "precision": 1.0,
+  "f1": 0.9995831596498541,
+  "unparsable": 0.00020833333333333335,
+  "repair_exact": 0.9991666666666666,
+  "repair_exact_when_flagged": 1.0,
+  "repair_box_accuracy": 0.9991666666666666,
+  "adopted_state_accuracy": 0.9995833333333334,
+  "by_error_kind": {
+    "add": {
+      "n": 825,
+      "flagged": 0.9987878787878788,
+      "repaired_exactly": 0.9987878787878788,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    },
+    "move": {
+      "n": 778,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    },
+    "remove": {
+      "n": 797,
+      "flagged": 0.998745294855709,
+      "repaired_exactly": 0.998745294855709,
+      "state_right": 0.998745294855709,
+      "wrote_candidate": 0.0
+    }
+  },
+  "by_error_location": {
+    "action boxes only": {
+      "n": 344,
+      "flagged": 0.9941860465116279,
+      "repaired_exactly": 0.9941860465116279,
+      "state_right": 0.997093023255814,
+      "wrote_candidate": 0.0
+    },
+    "untouched boxes only": {
+      "n": 1777,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    },
+    "both": {
+      "n": 279,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    }
+  },
+  "by_action": {
+    "move": {
+      "n": 1390,
+      "detection_accuracy": 0.9992805755395684,
+      "adopted_state_accuracy": 0.9992805755395684
+    },
+    "put": {
+      "n": 1158,
+      "detection_accuracy": 1.0,
+      "adopted_state_accuracy": 1.0
+    },
+    "remove": {
+      "n": 2252,
+      "detection_accuracy": 0.9995559502664298,
+      "adopted_state_accuracy": 0.9995559502664298
+    }
+  },
+  "verdict_from_written_state": {
+    "detection_accuracy": 1.0,
+    "flags_corrupted (recall)": 1.0,
+    "accepts_true (specificity)": 1.0,
+    "precision": 1.0,
+    "f1": 1.0
+  }
+}

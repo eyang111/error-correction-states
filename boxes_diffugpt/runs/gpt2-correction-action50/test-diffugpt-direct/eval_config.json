@@ -1,0 +1,11 @@
+{
+  "dataset": "boxes_corr_test",
+  "mode": "direct",
+  "model_name_or_path": "gpt2-medium",
+  "cutoff_len": 320,
+  "diffusion_steps": 64,
+  "logits_temp": 0.98,
+  "dtype": "auto",
+  "limit": null,
+  "checkpoint_dir": "/home/eyang1/boxes_diffugpt/work/outputs/diffugpt-m-correction-action50-retry"
+}

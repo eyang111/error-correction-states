@@ -1,0 +1,3 @@
+# Clones, unzipped Boxes data (the dataset authors ask that it never be committed), weights, checkpoints, results.
+work/
+__pycache__/

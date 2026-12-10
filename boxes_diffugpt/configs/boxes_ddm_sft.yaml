@@ -1,0 +1,51 @@
+# DiffuGPT-m ddm-sft on Boxes. Copied from DiffuLLaMA's LLaMA-Factory/examples/train_full/gpt2_full_ddm-sft.yaml;
+# lines that differ from the authors' file are marked [changed]. 3_train.sh fills in paths, the batch split and
+# the precision, and writes the final config to $OUTPUT_DIR/train_config.yaml.
+
+### model
+model_name_or_path: gpt2-medium   # AR base: config, tokenizer and architecture only. Must contain "medium".
+checkpoint_dir: null              # [changed] set to the released DiffuGPT-m weights (authors: their own pretraining run)
+print_param_status: false         # [changed] authors: true (prints all 292 parameter names)
+
+### method
+stage: ddm-sft
+do_train: true
+finetuning_type: full
+# deepspeed: examples/deepspeed/ds_z2_config.json   # [changed] off: not needed for 355M params; DDP via torchrun
+
+### dataset
+dataset: boxes_train              # [changed] authors: gsm
+eval_dataset: boxes_dev_loss      # [changed] diffusion loss on 1,024 dev rows (authors: val_size 64 carved out of train)
+template: empty
+cutoff_len: 256                   # longest Boxes example is 239 tokens (checked by 2_preflight.sh)
+streaming: false
+overwrite_cache: true
+preprocessing_num_workers: 16
+
+### output
+output_dir: null                  # set by 3_train.sh
+logging_steps: 10
+save_steps: 1000
+save_only_model: true             # [changed] every checkpoint is kept for dev selection, without optimizer state (~1.4 GB each)
+# save_total_limit: 2             # [changed] removed for the same reason
+plot_loss: false
+overwrite_output_dir: true
+
+### train
+per_device_train_batch_size: 128  # 3_train.sh keeps the global batch at 128 (GLOBAL_BATCH) and splits it into
+gradient_accumulation_steps: 1    # per-GPU batch x accumulation x GPUs, so the schedule is the same on any machine
+learning_rate: 3.0e-4
+num_train_epochs: 20.0            # [changed] authors: 200 on GSM8K. ~704 steps/epoch at batch 128; overridden by EPOCHS
+lr_scheduler_type: cosine
+warmup_steps: 2000
+bf16: true                        # 3_train.sh switches to fp16 on GPUs without bf16
+ddp_timeout: 180000000
+anneal_steps: 1                   # no attention-mask annealing: DiffuGPT already attends bidirectionally
+shift: true
+remove_unused_columns: false      # keeps src_mask, which marks the prompt positions that are never noised
+
+### eval
+val_size: 0                       # [changed] authors: 64
+per_device_eval_batch_size: 64
+eval_strategy: steps
+eval_steps: 1000

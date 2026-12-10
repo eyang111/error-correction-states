@@ -1,0 +1,81 @@
+{
+  "written_state_accuracy": 1.0,
+  "written_state_unreadable": 0.0,
+  "verdict_agrees_with_written_state": 1.0,
+  "examples": 4800,
+  "true_candidates": 2400,
+  "corrupted_candidates": 2400,
+  "detection_accuracy": 1.0,
+  "flags_corrupted (recall)": 1.0,
+  "accepts_true (specificity)": 1.0,
+  "precision": 1.0,
+  "f1": 1.0,
+  "unparsable": 0.0,
+  "repair_exact": 1.0,
+  "repair_exact_when_flagged": 1.0,
+  "repair_box_accuracy": 1.0,
+  "adopted_state_accuracy": 1.0,
+  "by_error_kind": {
+    "add": {
+      "n": 825,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    },
+    "move": {
+      "n": 778,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    },
+    "remove": {
+      "n": 797,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    }
+  },
+  "by_error_location": {
+    "action boxes only": {
+      "n": 344,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    },
+    "untouched boxes only": {
+      "n": 1777,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    },
+    "both": {
+      "n": 279,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0,
+      "state_right": 1.0,
+      "wrote_candidate": 0.0
+    }
+  },
+  "by_action": {
+    "move": {
+      "n": 1390,
+      "detection_accuracy": 1.0,
+      "adopted_state_accuracy": 1.0
+    },
+    "put": {
+      "n": 1158,
+      "detection_accuracy": 1.0,
+      "adopted_state_accuracy": 1.0
+    },
+    "remove": {
+      "n": 2252,
+      "detection_accuracy": 1.0,
+      "adopted_state_accuracy": 1.0
+    }
+  }
+}

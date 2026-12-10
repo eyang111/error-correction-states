@@ -1,0 +1,64 @@
+Data: /orcd/home/002/eyang1/boxes_diffugpt/work/DiffuLLaMA/LLaMA-Factory/data/boxes_correction_action50/corr_test.json
+AR checkpoint: /orcd/home/002/eyang1/boxes_diffugpt/runs/gpt2-correction-action50/checkpoint
+500 trajectories; 6000 steps; corrupt_share=0.5; seed=0
+Output: /orcd/home/002/eyang1/boxes_diffugpt/work/eval/closed_loop/boxes_corr_test/diffugpt-m-correction-action50-retry-direct-inject3-ar-comparison
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3578.07it/s]
+[closed loop] step 1/12: 500 trajectories in 16s
+[closed loop] step 2/12: 500 trajectories in 15s
+[closed loop] step 3/12: 500 trajectories in 15s
+[closed loop] step 4/12: 500 trajectories in 15s
+[closed loop] step 5/12: 500 trajectories in 14s
+[closed loop] step 6/12: 500 trajectories in 14s
+[closed loop] step 7/12: 500 trajectories in 14s
+[closed loop] step 8/12: 500 trajectories in 14s
+[closed loop] step 9/12: 500 trajectories in 14s
+[closed loop] step 10/12: 500 trajectories in 14s
+[closed loop] step 11/12: 500 trajectories in 14s
+[closed loop] step 12/12: 500 trajectories in 13s
+
+Metric                              DiffuGPT     GPT-2 AR
+teacher_forced_state_accuracy           -         1.000
+state_accuracy_all_steps              0.458       0.356
+final_state_accuracy                  0.438       0.256
+all_states_right                      0.042       0.020
+fallback_rate                         0.009       0.000
+DiffuGPT: recovery=0.103 over 3370 steps following a wrong state
+GPT-2 AR: recovery=0.033 over 3991 steps following a wrong state
+
+Step   DiffuGPT state accuracy   GPT-2 AR state accuracy
+   1                    90.60%                    99.80%
+   2                    84.60%                    99.80%
+   3                    79.80%                   100.00%
+   4                    12.20%                     2.00%
+   5                    21.40%                     5.60%
+   6                    28.20%                     8.40%
+   7                    30.60%                    11.20%
+   8                    36.40%                    14.60%
+   9                    39.80%                    17.20%
+  10                    40.20%                    19.80%
+  11                    42.00%                    23.40%
+  12                    43.80%                    25.60%
+
+Planted error after step 3 in every trajectory (500 each)
+Metric                                   DiffuGPT     GPT-2 AR
+ever_recovered                             0.588       0.258
+right_at_last_step                         0.438       0.256
+steps_to_first_recovery                    3.935       5.039
+first_step_right_true_candidate            0.162       0.034
+first_step_right_corrupted_candidate       0.086       0.008
+
+Steps after the error   DiffuGPT right   GPT-2 AR right
+                    1           12.20%            2.00%
+                    2           21.40%            5.60%
+                    3           28.20%            8.40%
+                    4           30.60%           11.20%
+                    5           36.40%           14.60%
+                    6           39.80%           17.20%
+                    7           40.20%           19.80%
+                    8           42.00%           23.40%
+                    9           43.80%           25.60%
+
+By error kind: recovered at some point (DiffuGPT / GPT-2 AR)
+  add     0.399 / 0.118   (n=153)
+  move    0.621 / 0.159   (n=182)
+  remove  0.727 / 0.497   (n=165)
